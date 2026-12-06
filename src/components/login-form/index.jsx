@@ -1,4 +1,4 @@
-import { ChevronLeft, Google } from "@mui/icons-material";
+import { ChevronLeft } from "@mui/icons-material";
 
 import { useState } from "react";
 
