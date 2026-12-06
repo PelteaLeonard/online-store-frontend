@@ -1,11 +1,10 @@
-import { Groups, Info } from "@mui/icons-material";
+import { Info } from "@mui/icons-material";
 import {
   Title,
   Container,
   TitleWrapper,
   InfoIconWrapper,
   MainIconWrapper,
-  GroupsIcon,
   Link,
 } from "./styles";
 import { Tooltip } from "@mui/material";
