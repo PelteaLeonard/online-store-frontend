@@ -214,6 +214,7 @@ function ManageAuthors() {
     return 0;
   };
 
+  // eslint-disable-next-line no-unused-vars
   const getComparator = (order, orderBy) => {
     return order === ORDER.desc
       ? (a, b) => descendingComparator(a, b, orderBy)
