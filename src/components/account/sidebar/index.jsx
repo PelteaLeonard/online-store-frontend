@@ -1,6 +1,5 @@
-import { Link, useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 import { Container, Item, List, Navigation, RouterLink } from "./styles";
-import { useEffect, useState } from "react";
 
 const links = [
   {
