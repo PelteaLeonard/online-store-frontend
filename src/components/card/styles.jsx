@@ -1,4 +1,4 @@
-import { AddShoppingCart, AddShoppingCartOutlined, ShoppingCartOutlined } from "@mui/icons-material";
+import { AddShoppingCart } from "@mui/icons-material";
 import { IconButton } from "@mui/material";
 import { styled } from "@mui/material/styles";
 

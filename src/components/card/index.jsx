@@ -1,6 +1,5 @@
-import cn from "classnames";
 import { Image } from "cloudinary-react";
-import { IconButton, Rating } from "@mui/material";
+import { Rating } from "@mui/material";
 import {
   ActualPrice,
   AddShoppingCartButton,
@@ -18,7 +17,6 @@ import {
   RatingWrapper,
   RecommendedPrice,
 } from "./styles";
-import { AddShoppingCart } from "@mui/icons-material";
 
 function Card(props) {
   let {
