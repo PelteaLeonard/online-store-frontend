@@ -7,7 +7,6 @@ import {
   GroupsIcon,
   AuthorIcon,
   ReviewIcon,
-  PublishingIcon,
 } from "./styles";
 
 const cards = [
